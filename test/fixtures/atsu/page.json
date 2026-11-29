@@ -1,0 +1,131 @@
+{
+ "mangaPage": {
+  "id": "oZOG5",
+  "released": 1514764800000,
+  "scanlators": [
+   {
+    "id": "cml2g1rs5000701pgm0b4uf46",
+    "name": "Asura"
+   },
+   {
+    "id": "cmgzlqc5aeuq3m191ynp3h67w",
+    "name": "Alpha"
+   },
+   {
+    "id": "cmq3017gt0000bkpdwcz3vdez",
+    "name": "Flame"
+   },
+   {
+    "id": "cmwsbs6ki0000xtodz5f73u8m",
+    "name": "Vortex"
+   },
+   {
+    "id": "cmwwfj68i0000b0od4vbzmtrj",
+    "name": "Kayn"
+   },
+   {
+    "id": "cmrtghn2b0005jypairbp347f",
+    "name": "Dusk"
+   }
+  ],
+  "views": "3.1M",
+  "authors": [
+   {
+    "id": "cmobyyioi0nyq6nm1hboii4m7",
+    "name": "Chu-Gong",
+    "slug": "chu-gong",
+    "type": "Author"
+   },
+   {
+    "id": "cmvbn28jn0h5xtopon1smcfnd",
+    "name": "DUBU (Redice Studio)",
+    "slug": "dubu-redice-studio",
+    "type": "Artist"
+   },
+   {
+    "id": "cmq74f04903ir15ocy6wvn79w",
+    "name": "Redice Studio",
+    "slug": "redice-studio",
+    "type": "Artist"
+   },
+   {
+    "id": "cmvbn28jl0h5wtopollem4kjx",
+    "name": "DISCIPLES (Redice Studio)",
+    "slug": "disciples-redice-studio",
+    "type": "Artist"
+   }
+  ],
+  "genres": [
+   {
+    "id": "39",
+    "name": "Action",
+    "weight": "Defining"
+   },
+   {
+    "id": "37",
+    "name": "Adventure",
+    "weight": "Defining"
+   },
+   {
+    "id": "31",
+    "name": "Drama",
+    "weight": "Defining"
+   },
+   {
+    "id": "36",
+    "name": "Fantasy",
+    "weight": "Defining"
+   },
+   {
+    "id": "5",
+    "name": "Tragedy",
+    "weight": "Defining"
+   }
+  ],
+  "tags": [
+   {
+    "id": "236",
+    "name": "Super Powers",
+    "namePath": "Themes > Super Powers",
+    "weight": "Core",
+    "isSpoiler": false
+   },
+   {
+    "id": "238",
+    "name": "War",
+    "namePath": "Themes > War",
+    "weight": "Core",
+    "isSpoiler": false
+   },
+   {
+    "id": "399",
+    "name": "Game Elements",
+    "namePath": "Settings > Game Elements",
+    "weight": "Core",
+    "isSpoiler": false
+   },
+   {
+    "id": "9999",
+    "name": "Big Twist",
+    "namePath": "x",
+    "weight": "Core",
+    "isSpoiler": true
+   }
+  ],
+  "englishTitle": null,
+  "isAdult": false,
+  "poster": {
+   "id": "posters/cGoOe70KFmmEBe4m.jpg",
+   "image": "posters/cGoOe70KFmmEBe4m.jpg",
+   "smallImage": "posters/cGoOe70KFmmEBe4m-small.avif",
+   "mediumImage": "posters/cGoOe70KFmmEBe4m-medium.avif",
+   "largeImage": "posters/cGoOe70KFmmEBe4m-large.avif"
+  },
+  "title": "Solo Leveling",
+  "type": "Manwha",
+  "medium": "Comic",
+  "synopsis": "In a world where awakened beings called “Hunters” must battle deadly monsters to protect humanity, Sung Jinwoo, nicknamed “the weakest hunter of all mankind,” finds himself in a constant struggle for survival. One day, after a brutal encounter in an overpowered dungeon wipes out his party and threatens to end his life, a mysterious System chooses him as its sole player: Jinwoo has been granted the rare opportunity to level up his abilities, possibly beyond any known limits. Follow Jinwoo’s journey as he takes on ever-stronger enemies, both human and monster, to discover the secrets deep within the dungeons and the ultimate extent of his powers.\n\n*Source: Tappytoon*\n\n---\n\nKnown as the Weakest Hunter of All Mankind, E-rank hunter Jinwoo Sung’s contribution to raids amounts to trying not to get killed. Unfortunately, between his mother’s hospital bills, his sister’s tuition, and his own lack of job prospects, he has no choice but to continue to put his life on the line. So when an opportunity arises for a bigger payout, he takes it…only to come face-to-face with a being whose power outranks anything he’s ever seen! With the party leader missing an arm and the only healer a quivering mess, can Jinwoo some­how find them a way out?\n\n*Source: Yen Press, Vol. 1*",
+  "status": "Completed",
+  "totalChapterCount": 200
+ }
+}

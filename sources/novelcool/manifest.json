@@ -1,0 +1,11 @@
+{
+  "id": "io.github.reaffirmed.novelcool",
+  "name": "NovelCool",
+  "version": "1.0.0",
+  "kind": "text",
+  "format": "novel",
+  "languages": ["en"],
+  "contentRating": "mature",
+  "domains": ["www.novelcool.com", "novelcool.com", "img.novelcool.com"],
+  "capabilities": ["listings"]
+}

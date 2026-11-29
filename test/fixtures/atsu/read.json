@@ -1,0 +1,37 @@
+{
+ "readChapter": {
+  "id": "K5EJkA",
+  "number": 200,
+  "title": "Chapter 200",
+  "scanlationMangaId": "cmwsbs6ki0000xtodz5f73u8m",
+  "pages": [
+   {
+    "id": "K5EJkA-2",
+    "image": "/static/pages/K5EJkA/b48c025de67c89cb.avif",
+    "number": 2,
+    "width": 720,
+    "height": 1899,
+    "aspectRatio": 0.3791469194312796,
+    "spreadStart": false
+   },
+   {
+    "id": "K5EJkA-1",
+    "image": "/static/pages/K5EJkA/d22589a305115b98.avif",
+    "number": 1,
+    "width": 720,
+    "height": 4000,
+    "aspectRatio": 0.18,
+    "spreadStart": false
+   },
+   {
+    "id": "K5EJkA-0",
+    "image": "/static/pages/K5EJkA/8022bc5eb4a3bf8f.avif",
+    "number": 0,
+    "width": 720,
+    "height": 4000,
+    "aspectRatio": 0.18,
+    "spreadStart": false
+   }
+  ]
+ }
+}

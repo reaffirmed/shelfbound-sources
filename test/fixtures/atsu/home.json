@@ -1,0 +1,32 @@
+{
+ "items": [
+  {
+   "id": "n9Kp",
+   "title": "Fall Me With Your Desire",
+   "image": "posters/D1N7UvFPHZsHi0Dt.jpg",
+   "smallImage": "posters/D1N7UvFPHZsHi0Dt-small.avif",
+   "mediumImage": "posters/D1N7UvFPHZsHi0Dt-medium.avif",
+   "largeImage": "posters/D1N7UvFPHZsHi0Dt-large.avif",
+   "isAdult": false,
+   "type": "Manga",
+   "medium": "Comic",
+   "mbRating": 6.63,
+   "views": "197",
+   "updatedAt": 1795978312393
+  },
+  {
+   "id": "MtaxI",
+   "title": "Changing the Genre From Angst to Heartwarming",
+   "image": "posters/D6PtDw2Cl9yJSkFs.jpg",
+   "smallImage": "posters/D6PtDw2Cl9yJSkFs-small.avif",
+   "mediumImage": "posters/D6PtDw2Cl9yJSkFs-medium.avif",
+   "largeImage": "posters/D6PtDw2Cl9yJSkFs-large.avif",
+   "isAdult": false,
+   "type": "Manhwa",
+   "medium": "Comic",
+   "mbRating": 6.95,
+   "views": "151K",
+   "updatedAt": 1795978271784
+  }
+ ]
+}
