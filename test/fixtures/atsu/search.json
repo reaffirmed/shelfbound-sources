@@ -1,0 +1,60 @@
+{
+ "facet_counts": [],
+ "found": 30,
+ "hits": [
+  {
+   "document": {
+    "id": "oZOG5",
+    "title": "Solo Leveling",
+    "englishTitle": null,
+    "authors": [
+     "GEE So-Lyung",
+     "JANG Sung-Lak",
+     "Redice Studio"
+    ],
+    "poster": "/static/posters/cGoOe70KFmmEBe4m.jpg",
+    "posterSmall": "/static/posters/cGoOe70KFmmEBe4m-small.avif",
+    "posterMedium": "/static/posters/cGoOe70KFmmEBe4m-medium.avif",
+    "type": "Manwha",
+    "medium": "Comic",
+    "isAdult": false,
+    "status": "Completed",
+    "year": 2018,
+    "mbRating": 8.61466666666667,
+    "popularity": "3.1M",
+    "dateAdded": 1751846327307,
+    "chapterCount": 201
+   }
+  },
+  {
+   "document": {
+    "id": "peR8",
+    "title": "Solo Leveling",
+    "englishTitle": null,
+    "authors": [],
+    "poster": "/static/posters/bgROJvAWZwi3HU1q.jpg",
+    "posterSmall": "/static/posters/bgROJvAWZwi3HU1q-small.avif",
+    "posterMedium": "/static/posters/bgROJvAWZwi3HU1q-medium.avif",
+    "type": "Manga",
+    "medium": "Novel",
+    "isAdult": false,
+    "status": "Completed",
+    "year": 2016,
+    "mbRating": 8.1872,
+    "popularity": "18K",
+    "dateAdded": 1787431084416,
+    "chapterCount": 270
+   }
+  }
+ ],
+ "out_of": 37079,
+ "page": 1,
+ "request_params": {
+  "collection_name": "manga",
+  "first_q": "solo leveling",
+  "per_page": 3,
+  "q": "solo leveling"
+ },
+ "search_cutoff": false,
+ "search_time_ms": 2
+}

@@ -1,0 +1,154 @@
+{
+ "genres": [
+  {
+   "id": "39",
+   "name": "Action"
+  },
+  {
+   "id": "46",
+   "name": "Adult"
+  },
+  {
+   "id": "37",
+   "name": "Adventure"
+  },
+  {
+   "id": "180",
+   "name": "Boys Love"
+  },
+  {
+   "id": "6",
+   "name": "Comedy"
+  },
+  {
+   "id": "31",
+   "name": "Drama"
+  },
+  {
+   "id": "36",
+   "name": "Fantasy"
+  },
+  {
+   "id": "4",
+   "name": "Girls Love"
+  },
+  {
+   "id": "10",
+   "name": "Hentai"
+  },
+  {
+   "id": "45",
+   "name": "Historical"
+  },
+  {
+   "id": "44",
+   "name": "Horror"
+  },
+  {
+   "id": "29",
+   "name": "Martial Arts"
+  },
+  {
+   "id": "32",
+   "name": "Mystery"
+  },
+  {
+   "id": "18",
+   "name": "Psychological"
+  },
+  {
+   "id": "9",
+   "name": "Romance"
+  },
+  {
+   "id": "1",
+   "name": "Sci-Fi"
+  },
+  {
+   "id": "7",
+   "name": "Slice of Life"
+  },
+  {
+   "id": "41",
+   "name": "Smut"
+  },
+  {
+   "id": "22",
+   "name": "Supernatural"
+  },
+  {
+   "id": "19",
+   "name": "Thriller"
+  },
+  {
+   "id": "5",
+   "name": "Tragedy"
+  }
+ ],
+ "tags": [
+  {
+   "id": "3495",
+   "name": "Regressor Protagonist",
+   "group": "Character Types",
+   "adult": false,
+   "safeCount": 137,
+   "adultCount": 7
+  },
+  {
+   "id": "2147",
+   "name": "Regressed Female Lead",
+   "group": "Character Types",
+   "adult": false,
+   "safeCount": 136,
+   "adultCount": 2
+  },
+  {
+   "id": "2461",
+   "name": "Regressed Male Lead",
+   "group": "Character Types",
+   "adult": false,
+   "safeCount": 113,
+   "adultCount": 12
+  },
+  {
+   "id": "748",
+   "name": "Age Regression",
+   "group": "Narrative Tropes",
+   "adult": false,
+   "safeCount": 686,
+   "adultCount": 50
+  },
+  {
+   "id": "5101",
+   "name": "Multiple Regressed Individuals",
+   "group": "Themes",
+   "adult": false,
+   "safeCount": 38,
+   "adultCount": 3
+  },
+  {
+   "id": "5574",
+   "name": "Mental Regression",
+   "group": "Themes",
+   "adult": false,
+   "safeCount": 9,
+   "adultCount": 2
+  },
+  {
+   "id": "1006",
+   "name": "Sexual Assault",
+   "group": "Activities",
+   "adult": true,
+   "safeCount": 318,
+   "adultCount": 333
+  },
+  {
+   "id": "366",
+   "name": "Prostitution",
+   "group": "Activities",
+   "adult": true,
+   "safeCount": 241,
+   "adultCount": 279
+  }
+ ]
+}

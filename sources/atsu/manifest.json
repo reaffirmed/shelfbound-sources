@@ -1,0 +1,11 @@
+{
+  "id": "io.github.reaffirmed.atsu",
+  "name": "Atsumaru",
+  "version": "1.0.0",
+  "kind": "images",
+  "format": "manhwa",
+  "languages": ["en"],
+  "contentRating": "mature",
+  "domains": ["atsu.moe", "cdn.atsu.moe"],
+  "capabilities": ["filters", "listings"]
+}

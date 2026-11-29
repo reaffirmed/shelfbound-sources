@@ -1,0 +1,11 @@
+{
+  "id": "io.github.reaffirmed.novelcool-manga",
+  "name": "NovelCool Manga",
+  "version": "1.0.0",
+  "kind": "images",
+  "format": "manhwa",
+  "languages": ["en"],
+  "contentRating": "mature",
+  "domains": ["www.novelcool.com", "novelcool.com", "img.novelcool.com", "*.movietop.cc"],
+  "capabilities": ["listings"]
+}
